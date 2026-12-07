@@ -4,12 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>اختبار اللغة العربية – الصف الثالث الإعدادي – الفصل الأول</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Reem+Kufi:wght@500;600;700&family=Aref+Ruqaa:wght@700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--red:#C8102E;--red-d:#7A0B16;--red-l:#FF3B55;--ink:#0E0B0C;--ink2:#1A1416;--white:#fff;--paper:#FBF8F6;--sand:#F3EEEB;--muted:#5E5457;--line:rgba(14,11,12,.14);--ok:#14804A;
---fa:"Reem Kufi","Alexandria",sans-serif;--fb:"Alexandria",sans-serif;--fx:"Aref Ruqaa","Reem Kufi",serif;
+--fa:"Segoe UI",Tahoma,Arial,sans-serif;--fb:"Segoe UI",Tahoma,Arial,sans-serif;--fx:"Segoe UI",Tahoma,Arial,sans-serif;
 --e:cubic-bezier(.77,0,.18,1);--e2:cubic-bezier(.2,.9,.1,1);--r:4px;--sh:6px 6px 0 var(--ink)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -131,7 +128,7 @@ button{font-family:inherit;cursor:pointer}
 .side{position:sticky;top:96px;padding:20px;box-shadow:var(--sh);border:2px solid var(--ink);background:#fff}
 .side h4{font-size:1rem;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
-.grid button{aspect-ratio:1;border:2px solid var(--ink);background:#fff;font-family:"Syne",var(--fa);font-weight:800;color:var(--ink);font-size:.85rem;transition:background .3s,color .3s,transform .35s var(--e)}
+.grid button{aspect-ratio:1;border:2px solid var(--ink);background:#fff;font-family:var(--fa);font-weight:800;color:var(--ink);font-size:.85rem;transition:background .3s,color .3s,transform .35s var(--e)}
 .grid button:not([disabled]):hover{transform:translateY(-3px)}
 .grid button[disabled]{opacity:.3;cursor:not-allowed}
 .grid button.done{background:var(--ink);color:#fff}
@@ -169,7 +166,7 @@ button{font-family:inherit;cursor:pointer}
 <style>
 #view-res{min-height:100vh;background:var(--paper);padding:34px 0 70px}
 .rhead{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:28px;box-shadow:var(--sh);border:2px solid var(--ink);background:#fff;animation:haPop .8s var(--e2) both}
-.score{font-family:"Syne",sans-serif;font-weight:800;font-size:4.2rem;line-height:1;color:var(--red);direction:ltr}
+.score{font-family:var(--fa);font-weight:800;font-size:4.2rem;line-height:1;color:var(--red);direction:ltr}
 .score small{font-size:1.4rem;color:var(--muted)}
 .rhead h2{font-size:1.7rem;margin-bottom:4px}
 .rhead p{color:var(--muted)}
