@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اختبار اللغة العربية – الصف الثالث الإعدادي – الفصل الأول</title>
+<style>
+:root{--red:#C8102E;--red-d:#7A0B16;--red-l:#FF3B55;--ink:#0E0B0C;--ink2:#1A1416;--white:#fff;--paper:#FBF8F6;--sand:#F3EEEB;--muted:#5E5457;--line:rgba(14,11,12,.14);--ok:#14804A;
+--fa:"Segoe UI",Tahoma,Arial,sans-serif;--fb:"Segoe UI",Tahoma,Arial,sans-serif;--fx:"Segoe UI",Tahoma,Arial,sans-serif;
+--e:cubic-bezier(.77,0,.18,1);--e2:cubic-bezier(.2,.9,.1,1);--r:4px;--sh:6px 6px 0 var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:var(--fb);background:var(--paper);color:var(--ink);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--fa);line-height:1.25;font-weight:700}
+button{font-family:inherit;cursor:pointer}
+::selection{background:var(--red);color:#fff}
+.hidden{display:none!important}
+.wrap{width:min(1100px,92vw);margin-inline:auto}
+@keyframes fadeIn{from{opacity:0}}
+@keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes wipeR{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+@keyframes modalIn{from{clip-path:inset(50% 0 50% 0)}to{clip-path:inset(-30px)}}
+@keyframes haPop{from{transform:scale(0) rotate(-90deg)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.btn-dl{background:#fff;color:var(--ink)}.btn-dl::before{background:var(--ink)}.btn-dl:hover{color:#fff}
+</style>
+</head>
+<body>
+<style>
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:2px solid var(--ink);border-radius:0;padding:14px 26px;font-weight:700;font-size:1rem;text-decoration:none;transition:transform .35s var(--e),box-shadow .35s var(--e),color .35s var(--e)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleX(0);transform-origin:right;transition:transform .55s var(--e)}
+.btn:not([disabled]):hover::before{transform:scaleX(1)}
+.btn:not([disabled]):hover{transform:translate(-3px,-3px);box-shadow:var(--sh)}
+.btn:active{transform:none!important;box-shadow:none!important}
+.btn-red{background:var(--red);color:#fff}.btn-red::before{background:var(--ink)}
+.btn-line{background:#fff;color:var(--ink)}.btn-line::before{background:var(--ink)}.btn-line:not([disabled]):hover{color:#fff}
+.btn[disabled]{opacity:.35;cursor:not-allowed}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;padding:7px 16px;font-size:.84rem;font-weight:600;clip-path:polygon(10px 0,100% 0,100% 100%,0 100%);animation:wipeR .8s var(--e) both}
+.card{border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:var(--r)}
+</style>
+
+<!-- ============ المقدمة ============ -->
+<style>
+#view-intro{min-height:100vh;background:#fff;background-image:radial-gradient(var(--line) 1.2px,transparent 1.4px);background-size:22px 22px}
+.intro-top{border-bottom:2px solid var(--ink);background:rgba(255,255,255,.92)}
+.intro-top .wrap{display:flex;align-items:center;gap:12px;height:66px}
+.avatar{flex:none;width:42px;height:42px;background:var(--red);color:#fff;display:grid;place-items:center;font-family:var(--fa);font-weight:700;font-size:1.2rem;border:2px solid var(--ink)}
+.intro-top b{font-family:var(--fa);font-size:1.1rem}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;padding:clamp(34px,6vw,70px) 0 70px;align-items:start}
+.intro h1{font-size:clamp(1.9rem,5vw,3rem);margin:16px 0 14px}
+.intro h1 .hl{color:var(--red);font-family:var(--fx)}
+.intro p.lead{color:var(--muted);font-size:1.05rem;animation:riseIn 1s .3s var(--e) both}
+.rules{list-style:none;margin-top:22px;display:grid;gap:12px}
+.rules li{display:flex;gap:12px;align-items:flex-start;animation:riseIn .7s var(--e) both;animation-delay:calc(.4s + var(--i)*.08s)}
+.rules svg{flex:none;width:24px;height:24px;color:var(--red);margin-top:4px}
+.form{padding:26px;box-shadow:var(--sh);border:2px solid var(--ink);background:#fff;animation:riseIn .8s .2s var(--e) both}
+.form h2{font-size:1.4rem;margin-bottom:6px}
+.form p{color:var(--muted);margin-bottom:16px}
+.lessons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 22px}
+.lessons span{border:2px solid var(--ink);padding:2px 10px;font-size:.82rem;font-weight:600;background:var(--paper)}
+.form .btn{width:100%}
+@media(max-width:860px){.intro{grid-template-columns:1fr}}
+</style>
+<div id="view-intro">
+ <div class="intro-top"><div class="wrap"><div class="avatar">ع</div><b>لغتنا العربية</b></div></div>
+ <div class="wrap"><div class="intro">
+  <div>
+   <span class="eyebrow">اختبار تجريبي • الفصل الأول</span>
+   <h1>اختبار اللغة العربية<br>للصف <span class="hl">الثالث الإعدادي</span></h1>
+   <p class="lead">اختر مصدر الأسئلة: ملفات البوربوينت أو اختبارات الوزارة (٥٠ سؤالًا في كل اختبار). اقرأ التعليمات جيدًا قبل أن تبدأ.</p>
+   <ul class="rules">
+    <li style="--i:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/></svg><span><b>٥٠ سؤالًا</b>: اختيار من متعدد وإجابات قصيرة (كلمة أو كلمتان).</span></li>
+    <li style="--i:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>يظهر <b>سؤال واحد في كل مرة</b>، ولا ينتقل إلى التالي إلا بعد الإجابة.</span></li>
+    <li style="--i:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/></svg><span>بعد حلّ كل الأسئلة اضغط <b>إرسال الاختبار</b> لتعرف نتيجتك.</span></li>
+    <li style="--i:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><span>ستظهر لك <b>الأسئلة الخاطئة وإجاباتها الصحيحة</b> بعد الإرسال.</span></li>
+   </ul>
+  </div>
+  <div class="form">
+   <h2>جاهز للبدء؟</h2>
+   <p>اختر مصدر الأسئلة:</p>
+   <button class="btn btn-red" id="start-ppt" type="button" style="width:100%">أسئلة من ملفات البوربوينت ←</button>
+   <button class="btn btn-red" id="start-min" type="button" style="width:100%;margin-top:12px">أسئلة من اختبارات الوزارة ←</button>
+   <a class="btn btn-dl" id="dl-btn" href="answers.pdf" download="نماذج-إجابة-اللغة-العربية.pdf" style="margin-top:12px;width:100%;text-decoration:none">تنزيل الملف ↓</a>
+  </div>
+ </div></div>
+</div>
+
+<!-- ============ الاختبار ============ -->
+<style>
+#view-exam{background:var(--paper);min-height:100vh}
+.exam-bar{position:sticky;top:0;z-index:30;background:#fff;border-bottom:2px solid var(--ink)}
+.exam-bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.who{display:flex;align-items:center;gap:12px;min-width:0}
+.who b{display:block;font-size:.98rem;white-space:nowrap}
+.who small{color:var(--muted);font-size:.8rem}
+.x-subj{font-size:.85rem;font-weight:700;padding:6px 14px;margin-inline-start:auto;margin-inline-end:10px;white-space:nowrap;background:var(--ink);color:#fff;max-width:46vw;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:620px){.x-subj{display:none}}
+.exit-btn{flex:none;display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--ink);color:var(--ink);font-weight:700;font-size:.92rem;padding:8px 14px;transition:background .3s,color .3s}
+.exit-btn:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.progress{height:6px;background:var(--sand)}
+.progress i{display:block;height:100%;background:var(--red);width:0;transition:width .6s var(--e);position:relative}
+.progress i::after{content:"";position:absolute;inset-block:0;inset-inline-end:0;width:6px;background:var(--ink)}
+.exam{display:grid;grid-template-columns:1fr 280px;gap:26px;padding:30px 0 60px;align-items:start}
+.qcard{padding:clamp(22px,4vw,36px);box-shadow:var(--sh);border:2px solid var(--ink);background:#fff}
+.qcard.in-next{animation:qNext .6s var(--e)}
+.qcard.in-prev{animation:qPrev .6s var(--e)}
+@keyframes qNext{from{clip-path:inset(0 100% 0 0);opacity:.4}to{clip-path:inset(-30px);opacity:1}}
+@keyframes qPrev{from{clip-path:inset(0 0 0 100%);opacity:.4}to{clip-path:inset(-30px);opacity:1}}
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.qnum{font-family:var(--fa);font-weight:700;font-size:1.05rem}
+.subj-tag{font-size:.8rem;font-weight:700;padding:5px 12px;background:var(--red);color:#fff;text-align:center}
+.qtext{font-family:var(--fa);font-size:clamp(1.15rem,2.6vw,1.45rem);font-weight:700;line-height:1.75;margin-bottom:22px}
+.pick-note{font-size:.9rem;color:var(--muted);margin:-8px 0 14px;font-weight:600}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;gap:14px;text-align:start;width:100%;background:#fff;border:2px solid var(--ink);padding:14px 16px;font-size:1.03rem;color:var(--ink);transition:color .4s var(--e),transform .35s var(--e),box-shadow .35s var(--e);animation:riseIn .5s var(--e) backwards;animation-delay:calc(.1s + var(--i,0)*.06s)}
+.opt::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--e)}
+.opt:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--red)}
+.opt .k{flex:none;width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--fa);font-weight:700;font-size:.95rem;background:#fff;color:var(--ink);transition:background .4s,color .4s,border-color .4s,transform .5s var(--e2)}
+.opt.sel{color:#fff}
+.opt.sel::before{transform:scaleX(1)}
+.opt.sel .k{background:var(--red);border-color:var(--red);color:#fff;transform:rotate(360deg)}
+.opt.pop{animation:optPop .45s var(--e2)}
+@keyframes optPop{40%{transform:scale(1.025)}100%{transform:none}}
+.field input{font-family:inherit;font-size:1.1rem;padding:15px 16px;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);outline:none;width:100%;transition:box-shadow .3s var(--e);animation:riseIn .5s .1s var(--e) backwards}
+.field input:focus{box-shadow:5px 5px 0 var(--red)}
+.field small{display:block;margin-top:8px;color:var(--muted);font-size:.84rem}
+.qnav{display:flex;justify-content:space-between;gap:12px;margin-top:26px}
+.req{color:var(--red);font-size:.9rem;font-weight:600;margin-top:14px;min-height:1.4em}
+.side{position:sticky;top:96px;padding:20px;box-shadow:var(--sh);border:2px solid var(--ink);background:#fff}
+.side h4{font-size:1rem;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.grid button{aspect-ratio:1;border:2px solid var(--ink);background:#fff;font-family:var(--fa);font-weight:800;color:var(--ink);font-size:.85rem;transition:background .3s,color .3s,transform .35s var(--e)}
+.grid button:not([disabled]):hover{transform:translateY(-3px)}
+.grid button[disabled]{opacity:.3;cursor:not-allowed}
+.grid button.done{background:var(--ink);color:#fff}
+.grid button.cur{background:var(--red);border-color:var(--red);color:#fff}
+.grid button.just{animation:gridPop .5s var(--e2)}
+@keyframes gridPop{50%{transform:scale(1.25) rotate(8deg)}}
+.legend{display:flex;gap:14px;margin:14px 0;font-size:.8rem;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border:2px solid var(--ink);background:#fff}
+.legend i.d{background:var(--ink)}
+.side .btn{width:100%}
+.count{font-size:.86rem;color:var(--muted);margin-bottom:12px}
+@media(max-width:900px){.exam{grid-template-columns:1fr}.side{position:static}.grid{grid-template-columns:repeat(10,1fr)}}
+@media(max-width:480px){.grid{grid-template-columns:repeat(5,1fr)}}
+</style>
+<div id="view-exam" class="hidden">
+ <div class="exam-bar"><div class="wrap">
+  <div class="who"><div class="avatar">ع</div><div><b>اختبار الفصل الأول</b><small>لغة عربية • الصف الثالث الإعدادي</small></div></div>
+  <span class="x-subj" id="x-subj"></span>
+  <button class="exit-btn" id="exit-btn" type="button">خروج</button>
+ </div><div class="progress"><i id="x-prog"></i></div></div>
+ <div class="wrap"><div class="exam">
+  <div><div class="qcard" id="qcard"></div></div>
+  <aside class="side">
+   <h4>خريطة الأسئلة</h4>
+   <div class="grid" id="qgrid"></div>
+   <div class="legend"><span><i class="d"></i>تمت الإجابة</span><span><i></i>لم تُجب</span></div>
+   <p class="count" id="x-count"></p>
+   <button class="btn btn-red" id="submit-btn" type="button">إرسال الاختبار</button>
+  </aside>
+ </div></div>
+</div>
+
+<!-- ============ النتيجة ============ -->
+<style>
+#view-res{min-height:100vh;background:var(--paper);padding:34px 0 70px}
+.rhead{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:28px;box-shadow:var(--sh);border:2px solid var(--ink);background:#fff;animation:haPop .8s var(--e2) both}
+.score{font-family:var(--fa);font-weight:800;font-size:4.2rem;line-height:1;color:var(--red);direction:ltr}
+.score small{font-size:1.4rem;color:var(--muted)}
+.rhead h2{font-size:1.7rem;margin-bottom:4px}
+.rhead p{color:var(--muted)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chips span{border:2px solid var(--ink);padding:2px 12px;font-weight:700;font-size:.88rem}
+.chips .g{background:var(--ink);color:#fff}.chips .b{background:var(--red);color:#fff;border-color:var(--red)}
+@media(max-width:560px){.rhead{grid-template-columns:1fr;text-align:center}}
+#view-res h3.sub{margin:34px 0 6px;font-size:1.35rem}
+.wr{border:2px solid var(--ink);background:#fff;padding:20px;margin-top:16px;position:relative;box-shadow:4px 4px 0 var(--red);animation:riseIn .6s var(--e) backwards}
+.wr .lb{display:inline-block;background:var(--ink);color:#fff;font-size:.78rem;font-weight:700;padding:2px 10px;margin-bottom:8px}
+.wr h4{font-size:1.12rem;margin-bottom:12px;font-family:var(--fa)}
+.ans{padding:9px 14px;margin-top:8px;border:2px solid var(--ink);font-weight:500}
+.ans b{display:block;font-size:.78rem;opacity:.75;font-weight:700}
+.ans.you{background:#FDECEE;border-color:var(--red);color:var(--red-d)}
+.ans.right{background:#E6F6EE;border-color:var(--ok);color:#0b5a33}
+.allok{border:2px solid var(--ink);background:#fff;box-shadow:var(--sh);padding:26px;text-align:center;font-family:var(--fa);font-size:1.4rem;margin-top:22px}
+.again{margin-top:30px;display:flex;justify-content:center}
+</style>
+<div id="view-res" class="hidden"><div class="wrap">
+ <div class="rhead"><div class="score" id="sc"></div><div><h2 id="rt"></h2><p id="rs"></p><div class="chips" id="chips"></div></div></div>
+ <h3 class="sub" id="wh"></h3>
+ <div id="wl"></div>
+ <div class="again"><button class="btn btn-red" id="again" type="button">إعادة المحاولة ↻</button></div>
+</div></div>
+
+<!-- ============ نوافذ ============ -->
+<style>
+.modal{position:fixed;inset:0;z-index:100;background:rgba(14,11,12,.72);display:grid;place-items:center;padding:20px;animation:fadeIn .3s}
+.modal-box{background:#fff;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--red);padding:32px;max-width:430px;width:100%;text-align:center;animation:modalIn .55s var(--e2)}
+.modal-box .ico{margin:0 auto 16px;width:60px;height:60px;background:var(--red);display:grid;place-items:center;color:#fff}
+.modal-box h3{font-size:1.4rem;margin-bottom:8px}
+.modal-box p{color:var(--muted);margin-bottom:22px}
+.modal-actions{display:flex;gap:10px}
+.modal-actions .btn{flex:1;padding:12px}
+</style>
+<div class="modal hidden" id="modal"><div class="modal-box">
+ <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></div>
+ <h3>إرسال الاختبار؟</h3><p>أجبت عن جميع الأسئلة. بعد الإرسال ستظهر نتيجتك والأسئلة التي أخطأت فيها.</p>
+ <div class="modal-actions"><button class="btn btn-line" id="modal-cancel" type="button">مراجعة</button><button class="btn btn-red" id="modal-ok" type="button">نعم، أرسل</button></div>
+</div></div>
+<div class="modal hidden" id="exit-modal"><div class="modal-box">
+ <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></div>
+ <h3>الخروج من الاختبار؟</h3><p>إذا خرجت الآن فستُحذف جميع الإجابات التي اخترتها.</p>
+ <div class="modal-actions"><button class="btn btn-line" id="exit-cancel" type="button">متابعة الاختبار</button><button class="btn btn-red" id="exit-ok" type="button">نعم، اخرج</button></div>
+</div></div>
+
+<script>
+var QMIN=[
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"إلى ماذا يدعو الشاعر في الأبيات الثلاثة الأولى من القصيدة؟",o:["التفاؤل والعطاء دون انتظار مقابل", "التمتع بجمال الطبيعة", "العطاء وتقديم الشكر للآخرين", "محبة الآخرين ومساعدتهم"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"ما غرض الشاعر من توظيف أسلوب الأمر في «كن بلسمًا» و«أحسن»؟",o:["النصح والتوجيه", "الاستنكار", "التعجب", "التحذير"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"ما الصفة التي ينهانا الشاعر عن الاتصاف بها في البيت الثاني؟",o:["البخل", "الكذب", "الغرور", "الجهل"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"لماذا ينهانا الشاعر عن صفة البخل؟",o:["لأنها من الصفات الذميمة التي تفكك العلاقات", "لأنها تضيّع المال", "لأنها تجلب الحزن", "لأنها تبعد الإنسان عن الطبيعة"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"لماذا يدعو الشاعر إلى الاقتداء بالغيث والزهرة والبلبل؟",o:["لأنهم يعطون دون انتظار مقابل", "لأنهم أجمل ما في الطبيعة", "لأنهم يحتاجون إلى رعاية", "لأنهم يتغيرون بتغير الفصول"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"ما نوع الأسلوب في عبارة «يا صاحِ»؟",o:["نداء", "استفهام", "نهي", "توكيد"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"ما الاسم الممدود في قول الشاعر: «أيّ الجزاءِ الغيثُ يبغي إن همى؟»",o:["الجزاء", "الغيث", "يبغي", "همى"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"أيٌّ مما يأتي لم يرد في قصيدة «كن بلسمًا»؟",o:["أسلوب التعجب", "أسلوب النداء", "توظيف عناصر الطبيعة", "كلمات متضادة"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"أجب عن «ألم أقدّم الإحسان دون انتظار مقابل؟» بالإثبات:",o:["بلى، قدّمتُ الإحسان دون انتظار مقابل", "نعم، لم أقدّم الإحسان دون انتظار مقابل", "نعم، قدّمتُ الإحسان", "لم أقدّم الإحسان"]},
+{l:"قصيدة «أنتِ الهوى»",t:'m',q:"ما معنى «يعتري» في قول الشاعر: «وفي الكرى يعتريه الهمّ والتعب»؟",o:["يصيب ويستولي عليه", "يفارق ويبتعد عنه", "يفرح ويسرّ", "يُنسى ويُترك"]},
+{l:"قصيدة «أنتِ الهوى»",t:'m',q:"ما نوع الأسلوب في «أين النخل والرطب؟»",o:["استفهام", "نداء", "توكيد", "نفي"]},
+{l:"قصيدة «أنتِ الهوى»",t:'m',q:"ما نوع الأسلوب في «إنها لي أمٌّ برّةٌ وأبُ»؟",o:["توكيد", "نداء", "استفهام", "أمر"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'m',q:"يشير اسم الإشارة «هذا» في قول الشاعر «وهذا ما شدا» إلى:",o:["البلبل", "الغيث", "الصاحب", "الزهرة"]},
+{l:"الأسماء المقصورة والمنقوصة والممدودة",t:'m',q:"أيّ الأسماء الآتية اسم مقصور؟",o:["الذكرى", "الداعي", "أفياء", "السماء"]},
+{l:"الأسماء المقصورة والمنقوصة والممدودة",t:'m',q:"أيّ الأسماء الآتية اسم منقوص؟",o:["الداعي", "الذكرى", "أفياء", "الجزاء"]},
+{l:"الأسماء المقصورة والمنقوصة والممدودة",t:'m',q:"ما جمع المذكر السالم لكلمة «مرتجى»؟",o:["مرتجَون", "مرتجيون", "مرتجات", "مرتجاوون"]},
+{l:"الأسماء المقصورة والمنقوصة والممدودة",t:'m',q:"ما مثنى كلمة «بيداء»؟",o:["بيداوان", "بيداءان", "بيدايان", "بيدان"]},
+{l:"اقتران جواب الشرط بالفاء",t:'m',q:"في «إذا نظرتَ إلى الحياة بتفاؤل فستغمرك السعادة» اقترن جواب الشرط بالفاء لأنه:",o:["جملة فعلية مسبوقة بحرف السين", "جملة اسمية", "فعل ماضٍ", "فعل أمر"]},
+{l:"اقتران جواب الشرط بالفاء",t:'m',q:"في «إن أحسنتَ إلى الناس فالفلاحُ سبيلُك» اقترن جواب الشرط بالفاء لأنه:",o:["جملة اسمية", "جملة فعلية مسبوقة بحرف السين", "فعل طلبي", "مسبوق بـ «قد»"]},
+{l:"قصيدة «إنَّ الكِرامَ قَلِيلُ»",t:'m',q:"أيٌّ مما يأتي من الأفكار الجزئية الواردة في «إنّ الكرام قليل»؟",o:["صون العرض والدفاع عنه", "الإسراع إلى تناول الطعام في المناسبات", "الافتخار بأن قومه كثيرو العدد", "التفاخر بالمال"]},
+{l:"قصيدة «إنَّ الكِرامَ قَلِيلُ»",t:'m',q:"في قول الشاعر «فنحن كماء المزن» شبّه قومه بـ:",o:["السحاب غزير الأمطار", "الأرض الخصبة", "النهر الجاري", "الشمس المضيئة"]},
+{l:"قصيدة «إنَّ الكِرامَ قَلِيلُ»",t:'m',q:"أفادت كلمة «قَؤُول» في قول الشاعر «قَؤولٌ لِما قالَ الكِرامُ فَعولُ»:",o:["صيغة مبالغة", "نعتًا", "عطفًا", "حالًا"]},
+{l:"قصيدة «إنَّ الكِرامَ قَلِيلُ»",t:'m',q:"ما مفرد كلمة «المُزْن»؟",o:["مُزْنة", "مازنة", "مَزَن", "مُزُنات"]},
+{l:"قصيدة «إنَّ الكِرامَ قَلِيلُ»",t:'m',q:"من صفات العرب الكريمة التي كانوا يعتزّون بها:",o:["شدّة بأسهم", "مهادنة العدو", "الافتخار بالفقر", "الغنى والترف"]},
+{l:"قصيدة «هي أمتي»",t:'m',q:"ما غرض الشاعر من تكرار جملة «هي أمتي» في الأبيات الثلاثة الأولى؟",o:["التأكيد على فخره وانتمائه لأمته", "طلب المساعدة", "الاستفهام عن حال أمته", "التحسر على ماضيها"]},
+{l:"قصيدة «هي أمتي»",t:'m',q:"في قوله «ماضٍ من التاريخ أبيض ناصع» شبّه الشاعر ماضي أمته بـ:",o:["الشيء شديد البياض", "السحاب الأبيض", "الثوب الجديد", "الثلج البارد"]},
+{l:"قصيدة «هي أمتي»",t:'m',q:"كلمة «أكرِمْ بها» صيغة:",o:["تعجب", "أمر", "فعل ماضٍ", "نداء"]},
+{l:"قصيدة «هي أمتي»",t:'m',q:"كلمة «ماضٍ» في قوله «ماضٍ من التاريخ أبيض ناصع» اسم:",o:["منقوص", "مقصور", "ممدود", "صحيح الآخر"]},
+{l:"الاستثناء بـ «إلّا»",t:'m',q:"ما حكم المستثنى بـ «إلّا» في «الصورُ في القصيدة معبّرةٌ إلّا صورةً»؟",o:["واجب النصب", "جائز النصب", "جائز البدل من المستثنى منه", "يعرب حسب موقعه"]},
+{l:"المعجم",t:'m',q:"ما الجذر الذي نبحث به في المعجم عن معنى كلمة «الاستطلاع»؟",o:["ط ل ع", "س ط ع", "ط ا ع", "ط ل ل"]},
+{l:"نص «خُلُق المسلم»",t:'m',q:"ما فائدة طول الصمت كما تفهم من نصيحة الرسول ﷺ لأبي ذر؟",o:["مطردة للشيطان وعون على أمر الدين", "يزيد الرزق", "يطيل العمر", "يجلب كثرة الأصدقاء"]},
+{l:"نص «خُلُق المسلم»",t:'m',q:"ما علاقة الجملة «لاستقامة اللسان ثلاث مراحل» بما بعدها (المراحل)؟",o:["إجمال وتفصيل", "سبب ونتيجة", "ترادف", "تفصيل وإجمال"]},
+{l:"أسلوب الشرط",t:'m',q:"ما المعنى الذي تفيده أداة الشرط «لو»؟",o:["امتناع الجواب لامتناع الشرط", "الاستقبال والتحقق", "الطلب", "التمني فقط"]},
+{l:"الاستثناء بـ «إلّا»",t:'m',q:"ما حكم المستثنى بـ «إلّا» في «عاش الناس في سعادة إلّا المتعصّبَ»؟",o:["يجب النصب على الاستثناء", "يجوز النصب أو يعرب بدلًا", "يعرب حسب الموقع", "يجب الجر"]},
+{l:"الممنوع من الصرف",t:'m',q:"ما الاسم الممنوع من الصرف في عبارة «يتبارى اللاعبون في الميادين»؟",o:["الميادين", "اللاعبون", "يتبارى", "في"]},
+{l:"الممنوع من الصرف",t:'m',q:"ما الضبط الصحيح لكلمة «أصدقاء» في عبارة «وخرجوا كأصدقاءَ بنفوس صافية»؟",o:["أصدقاءَ", "أصدقاءِ", "أصدقاءٌ", "أصدقاءً"]},
+{l:"أسلوب النفي والإثبات",t:'m',q:"أجب بالإثبات عن السؤال: «أليس الرجلُ سعيدًا؟»",o:["بلى، الرجل سعيد", "نعم، الرجل سعيد", "نعم، ليس الرجل سعيدًا", "لا، الرجل سعيد"]},
+{l:"أسلوب المدح والذم",t:'m',q:"ما المخصوص بالذم في عبارة «لا حبّذا إهمالُ تربيةِ الأبناء»؟",o:["إهمال تربية الأبناء", "لا حبذا", "تربية", "الأبناء"]},
+{l:"نص «مغاني العز أوطاني»",t:'m',q:"يدعو الشاعر في قوله «ليس كل الدهر يومًا واحدًا» إلى:",o:["الصبر", "الإحسان", "التعاون", "المحبة"]},
+{l:"نص «مغاني العز أوطاني»",t:'m',q:"أين يرى الشاعر أفضل لحظات الإنسان؟",o:["في عمل الخير والإحسان", "في اللهو والمرح", "في السفر والتنقل", "في جمع المال"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'s',q:"ما مرادف كلمة «غنّى» في أبيات «كن بلسمًا»؟",a:"شدا",k:["شدا"]},
+{l:"قصيدة «كُنْ بَلْسَمًا»",t:'s',q:"ما مضاد كلمة «ابتسم»؟",a:"تجهّم",k:["تجهم"]},
+{l:"قصيدة «إنَّ الكِرامَ قَلِيلُ»",t:'s',q:"ما مضاد كلمة «عزيز» في أبيات «إنّ الكرام قليل»؟",a:"ذليل",k:["ذليل", "مهان", "ضعيف", "ذل"]},
+{l:"قصيدة «إنَّ الكِرامَ قَلِيلُ»",t:'s',q:"ما مفرد كلمة «كُهول»؟",a:"كَهْل",k:["كهل"]},
+{l:"نص «الأيام» لطه حسين",t:'s',q:"ما مرادف كلمة «غمّسها» كما وردت في النص؟",a:"غمرها",k:["غمرها", "غمر", "غطسها", "غطس"]},
+{l:"قصيدة «أنتِ الهوى»",t:'s',q:"ما مفرد كلمة «أفياء»؟",a:"فَيْء",k:["في", "فيء"]},
+{l:"الأسماء المقصورة والمنقوصة والممدودة",t:'s',q:"ما مثنى كلمة «ساعٍ»؟",a:"ساعيان",k:["ساعيان"]},
+{l:"نص السماحة",t:'s',q:"ما جمع كلمة «ثروة»؟",a:"ثروات",k:["ثروات", "ثرى"]},
+{l:"نص السماحة",t:'s',q:"ما مضاد كلمة «العزّة»؟",a:"الذلّة",k:["ذله", "ذل", "هوان", "الهوان"]},
+{l:"أسلوب الشرط",t:'s',q:"ما اسم أداة الشرط التي تدل على امتناع الجواب لامتناع الشرط؟",a:"لو",k:["لو"]}
+];
+var QPPT=[
+/* القصائد */
+{l:'قصيدة «أنتِ الهوى»',t:'m',q:'ما معنى كلمة «أفياء» في قول الشاعر: «وأينَ أفياءُ أشجارٍ تظلّلُني»؟',o:['ظلال','ثمار','طيور','جداول']},
+{l:'قصيدة «أنتِ الهوى»',t:'m',q:'ما الفكرة العامة لقصيدة «أنتِ الهوى»؟',o:['التغنّي بجمال البحرين والتعبير عن الشوق والحنين إليها والتضحية في سبيلها','وصف رحلة بحرية طويلة','الفخر بكثرة المال والأتباع','الدعوة إلى التفاؤل من خلال التأمل في الطبيعة']},
+{l:'قصيدة «أنتِ الهوى»',t:'m',q:'في قول الشاعر «يا دُرّةَ البحرِ» شبّه الشاعر البحرين بـ:',o:['اللؤلؤة الكبيرة التي تتوسّط البحر','الأم الحنون','الشمس المضيئة','الفراشة بين الأزهار']},
+{l:'قصيدة «أنتِ الهوى»',t:'s',q:'ما مفرد كلمة «رُباها» (جمع رُبى)؟',a:'رابية',k:['رابيه','ربوه']},
+{l:'قصيدة «كُنْ بَلْسَمًا»',t:'m',q:'ما معنى كلمة «همى» في قول الشاعر: «أيَّ الجزاءِ الغيثُ يبغي إنْ هَمَى؟»',o:['سال وصبّ','غضب','جفّ وانقطع','ارتفع وعلا']},
+{l:'قصيدة «كُنْ بَلْسَمًا»',t:'s',q:'ما ضدّ كلمة «حلاوة» في قول الشاعر: «وحلاوةً إنْ صارَ غيرُكَ عَلْقَمَا»؟ (اكتب الكلمة المقابلة لها في البيت)',a:'علقم',k:['علقم']},
+{l:'قصيدة «كُنْ بَلْسَمًا»',t:'m',q:'ما الفكرة الرئيسة للمقطع الثاني (الأبيات 4–6) من قصيدة «كن بلسمًا»؟',o:['دعوة الإنسان إلى المحبة والاقتداء بالطبيعة في عطائها','الحثّ على الصبر على الفقر','وصف قسوة الدهر وأذاه','الفخر بشجاعة القوم']},
+{l:'قصيدة «لا تَسَلْ كَيْفَ كُنّا»',t:'s',q:'ما مفرد كلمة «الكتاتيب»؟',a:'كُتّاب',k:['كتاب']},
+{l:'قصيدة «لا تَسَلْ كَيْفَ كُنّا»',t:'m',q:'ما الأسلوب في قول الشاعر: «واقتناءُ الكتابِ أشهى إلى نفسي وأحلى منِ اقتناءِ الثيابِ»؟',o:['أسلوب تفضيل','أسلوب شرط','أسلوب نداء','أسلوب استثناء']},
+{l:'قصيدة «إنَّ الكِرامَ قَلِيلُ»',t:'m',q:'ما معنى كلمة «تُعيِّرنا» في قول الشاعر: «تُعيِّرُنا أنّا قليلٌ عديدُنا»؟',o:['تلومنا وتعيب علينا','تمدحنا وتثني علينا','تسألنا وتستفسر منا','تحذّرنا وتنصحنا']},
+{l:'قصيدة «إنَّ الكِرامَ قَلِيلُ»',t:'m',q:'ما الفكرة العامة لقصيدة «إنّ الكرام قليل»؟',o:['افتخار الشاعر بشجاعة قومه وصفاتهم الحميدة رغم قلّة عددهم','الحنين إلى الوطن البعيد','الدعوة إلى التفاؤل بالحياة','الفخر بكثرة المال والديون']},
+{l:'قصيدة «إنَّ الكِرامَ قَلِيلُ»',t:'s',q:'ما مفرد كلمة «كهول»؟',a:'كَهْل',k:['كهل']},
+{l:'قصيدة «قِيَمٌ عَرَبِيَّةٌ»',t:'s',q:'ما ضدّ كلمة «أوسِر» (أكون غنيًّا) في قول الشاعر: «كيفَ أوسِرُ مرّةً وأعسِرُ»؟ اكتب الفعل المقابل لها.',a:'أعسِر',k:['اعسر']},
+{l:'قصيدة «قِيَمٌ عَرَبِيَّةٌ»',t:'m',q:'ما الفكرة العامة لقصيدة «قيم عربية»؟',o:['فخر الشاعر بما يقوم به مع قومه وبيان فضله وتميّزه عنهم','وصف جمال الطبيعة وأثرها في النفس','الحنين إلى الوطن والغربة','الفخر بقوة السيوف في الحروب']},
+{l:'قصيدة «قِيَمٌ عَرَبِيَّةٌ»',t:'m',q:'ما معنى كلمة «رِفدًا» في قول الشاعر: «لم أُكلِّفْهمُ رِفدا»؟',o:['إعانة وعطاء','ظلمًا وأذى','خوفًا وقلقًا','حقدًا وكرهًا']},
+/* المقصور والمنقوص والممدود */
+{l:'المقصور والمنقوص والممدود',t:'m',q:'الاسم المقصور هو اسم معرب آخره:',o:['ألف لازمة مفتوح ما قبلها','ياء لازمة مكسور ما قبلها','همزة قبلها ألف زائدة','تاء مربوطة']},
+{l:'المقصور والمنقوص والممدود',t:'s',q:'صنّف كلمة «الراعي»: مقصور أم منقوص أم ممدود؟',a:'منقوص',k:['منقوص']},
+{l:'المقصور والمنقوص والممدود',t:'s',q:'صنّف كلمة «الهيجاء»: مقصور أم منقوص أم ممدود؟',a:'ممدود',k:['ممدود']},
+{l:'المقصور والمنقوص والممدود',t:'m',q:'كيف يُعرب الاسم المقصور؟',o:['بحركات مقدّرة على آخره','بحركات ظاهرة دائمًا','بالحروف نيابةً عن الحركات','مبني لا يتغيّر آخره']},
+/* الاستثناء بإلّا */
+{l:'الاستثناء بـ «إلّا»',t:'m',q:'ما حكم المستثنى بـ«إلّا» بعد كلام تامّ مثبت؟',o:['واجب النصب','واجب الرفع','واجب الجر','يجوز فيه الجر']},
+{l:'الاستثناء بـ «إلّا»',t:'s',q:'ما أداة الاستثناء في جملة: «حضر الطلاب إلّا طالبًا»؟',a:'إلّا',k:['الا']},
+{l:'الاستثناء بـ «إلّا»',t:'m',q:'في «ما حضر الطلابُ إلّا طالبًا» (كلام تام منفي) يجوز في المستثنى:',o:['النصب أو الإتباع (البدل)','النصب فقط','الجر فقط','الإتباع فقط']},
+/* غير وسوى */
+{l:'الاستثناء بـ «غير» و«سوى»',t:'m',q:'ما إعراب المستثنى الواقع بعد «غير» أو «سوى» مثل «صفحةٍ» في: قرأ الفصل غيرَ صفحةٍ؟',o:['مضاف إليه مجرور','مفعول به منصوب','فاعل مرفوع','مبتدأ مرفوع']},
+{l:'الاستثناء بـ «غير» و«سوى»',t:'s',q:'«سوى» تُعامل في الإعراب معاملة أيّ اسم: مقصور أم منقوص أم ممدود؟',a:'المقصور',k:['مقصور']},
+{l:'الاستثناء بـ «غير» و«سوى»',t:'m',q:'في «ما تأخّر الضيوفُ غيرَ ضيفٍ» (كلام تام منفي) يجوز في «غير»:',o:['النصب على الاستثناء أو الإتباع بدلًا','النصب فقط','الرفع فقط','الجر بحرف جر']},
+/* عدا وخلا */
+{l:'الاستثناء بـ «عدا» و«خلا»',t:'m',q:'ما حكم المستثنى بعد «عدا» و«خلا»؟',o:['يجوز نصبه وجرّه','يجب نصبه','يجب جرّه','يجب رفعه']},
+{l:'الاستثناء بـ «عدا» و«خلا»',t:'m',q:'إذا جُرّ المستثنى في «قرأتُ الكتابَ خلا فصلٍ» فإن «خلا» تُعرب:',o:['حرف جر','فعلًا ماضيًا','اسمًا مجرورًا','مبتدأ']},
+/* الممنوع من الصرف */
+{l:'الممنوع من الصرف لعلّة واحدة',t:'m',q:'الاسم الممنوع من الصرف هو الاسم الذي:',o:['لا يلحقه التنوين','يلحقه التنوين دائمًا','لا يُعرب','لا تظهر عليه الضمة']},
+{l:'الممنوع من الصرف لعلّة واحدة',t:'s',q:'ما علامة جرّ الممنوع من الصرف؟',a:'الفتحة (نيابةً عن الكسرة)',k:['فتحه']},
+{l:'الممنوع من الصرف لعلّة واحدة',t:'m',q:'أيّ الكلمات الآتية ممنوعة من الصرف لعلّة واحدة؟',o:['صحراء','كتاب','سُبل','خِصال']},
+{l:'الممنوع من الصرف لعلّة واحدة',t:'s',q:'ما وزن كلمة «دعائم» (صيغة منتهى الجموع)؟',a:'فعائل',k:['فعايل','فعائل']},
+/* الشرط */
+{l:'أسلوب الشرط',t:'m',q:'أدوات الشرط الجازمة تجزم:',o:['فعلين: فعل الشرط وجوابه','فعلًا واحدًا فقط','الأسماء بعدها','الحروف فقط']},
+{l:'أسلوب الشرط',t:'m',q:'أيّ الأدوات الآتية تُستعمل في الشرط للدلالة على الزمان؟',o:['متى','أينَ','مهما','كيفما']},
+{l:'أسلوب الشرط',t:'s',q:'الأداة «ما» في أسلوب الشرط تُستعمل لـ…؟',a:'غير العاقل',k:['غير عاقل']},
+{l:'أسلوب الشرط',t:'m',q:'في «إنْ تحافظْ على صلاتك تفلحْ»: علامة جزم فعل الشرط «تحافظْ» هي:',o:['السكون','حذف النون','حذف حرف العلة','الفتحة']},
+/* اقتران الجواب بالفاء */
+{l:'اقتران جواب الشرط بالفاء',t:'m',q:'يجب اقتران جواب الشرط بالفاء إذا كان جملة:',o:['اسمية','فعلية فعلها مضارع مجزوم','فعلية فعلها ماضٍ متصرّف','فعلية فعلها مضارع مرفوع']},
+{l:'اقتران جواب الشرط بالفاء',t:'s',q:'اذكر فعلًا جامدًا يجب أن يقترن جوابه بالفاء.',a:'نِعمَ / بئسَ / عسى / ليسَ',k:['نعم','بئس','عسي','ليس']},
+{l:'اقتران جواب الشرط بالفاء',t:'m',q:'لماذا اقترن الجواب بالفاء في «إذا كثر التردد فسينعكس ذلك بالسوء»؟',o:['لأن الجواب جملة فعلية مسبوقة بالسين','لأن الجواب جملة اسمية','لأن فعل الجواب أمر','لأن فعل الجواب جامد']},
+{l:'اقتران جواب الشرط بالفاء',t:'s',q:'«إن أردتَ النجاح فلا تستسلمْ»: ما نوع الطلب في جواب الشرط؟',a:'نهي',k:['نهي']},
+/* التفضيل */
+{l:'أسلوب التفضيل',t:'m',q:'يأتي اسم التفضيل على وزن:',o:['أفعل','فاعل','مفعول','فعلان']},
+{l:'أسلوب التفضيل',t:'s',q:'في «الفهد أسرعُ من الأسد»: ما المفضَّل عليه؟',a:'الأسد',k:['اسد']},
+{l:'أسلوب التفضيل',t:'m',q:'أيّ الأفعال الآتية لا يُصاغ منه اسم التفضيل مباشرة لأنه غير ثلاثي؟',o:['استخرج','كتب','عظُم','سبق']},
+/* التعجب */
+{l:'أسلوب التعجّب',t:'m',q:'ما صيغتا التعجّب القياسيتان؟',o:['ما أفعلَه، وأفعِلْ به','نِعمَ وبئس','هل وأم','إلّا وغير']},
+{l:'أسلوب التعجّب',t:'s',q:'من أيّ فعل اشتُقّت صيغة التعجّب «ما أعظمَ»؟',a:'عظُم',k:['عظم']},
+{l:'أسلوب التعجّب',t:'m',q:'لا يُصاغ التعجّب القياسي مباشرة من الفعل:',o:['كان (الفعل الناقص)','كرُم','عظُم','راع']},
+/* الاستفهام */
+{l:'أسلوب الاستفهام',t:'m',q:'أيّ الأدوات الآتية حرف استفهام وليس اسمًا؟',o:['هل','متى','كيف','أين']},
+{l:'أسلوب الاستفهام',t:'m',q:'«ألم تدركْ أهمية البرمجة؟» — كيف تكون الإجابة للإثبات؟',o:['بلى','نعم','لا','كلا']},
+/* المدح والذم */
+{l:'أسلوبا المدح والذم',t:'m',q:'أيّ الأفعال الآتية يُستعمل للذم؟',o:['بئس','نِعم','حبّذا','عسى']},
+{l:'أسلوبا المدح والذم',t:'s',q:'في «نِعمَ الرجلُ الصادقُ»: ما المخصوص بالمدح؟',a:'الصادق',k:['صادق']},
+{l:'أسلوبا المدح والذم',t:'m',q:'في «حبّذا الاجتهادُ»: ما إعراب «ذا»؟',o:['اسم إشارة مبني في محل رفع فاعل','مبتدأ مؤخر مرفوع','فعل ماضٍ جامد','حرف جر']}
+];
+var Q=QMIN;
+
+function norm(s){
+ s=String(s||'').replace(/[ً-ٰٟـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي');
+ s=s.replace(/[^ء-ي0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+ return s.split(' ').filter(Boolean).map(function(w){w=w.replace(/ء$/,'');return (w.length>=5&&w.indexOf('ال')===0)?w.slice(2):w}).join(' ');
+}
+function checkText(u,keys){
+ var n=' '+norm(u)+' ';
+ if(n.trim().split(' ').length>7)return false;
+ return keys.some(function(k){return n.indexOf(' '+norm(k)+' ')>-1});
+}
+
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var $=function(i){return document.getElementById(i)};
+var KEYS=['أ','ب','ج','د'],N=Q.length;
+var S={cur:0,ans:[],opts:[]},navDir=1,just=-1;
+function newAttempt(){S={cur:0,ans:new Array(N).fill(null),opts:Q.map(function(q){return q.t==='m'?shuffle(q.o):null})}}
+function view(v){['view-intro','view-exam','view-res'].forEach(function(x){$(x).classList.toggle('hidden',x!==v)});window.scrollTo(0,0)}
+function answered(i){var a=S.ans[i];return a!==null&&String(a).trim()!==''}
+function cnt(){var c=0;for(var i=0;i<N;i++)if(answered(i))c++;return c}
+function firstOpen(){for(var i=0;i<N;i++)if(!answered(i))return i;return N-1}
+function allDone(){return cnt()===N}
+
+function renderQ(){
+ var i=S.cur,q=Q[i],body;
+ if(q.t==='m'){
+  body='<div class="qtext">'+esc(q.q)+'</div><div class="opts">'+S.opts[i].map(function(o,j){return '<button type="button" class="opt'+(S.ans[i]===o?' sel':'')+'" data-opt="'+j+'" style="--i:'+j+'"><span class="k">'+KEYS[j]+'</span><span>'+esc(o)+'</span></button>'}).join('')+'</div>';
+ }else{
+  body='<div class="qtext">'+esc(q.q)+'</div><p class="pick-note">اكتب إجابة قصيرة:</p><div class="field"><input id="ti" type="text" autocomplete="off" placeholder="اكتب إجابتك هنا…" value="'+esc(S.ans[i]||'').replace(/"/g,'&quot;')+'"><small>كلمة أو كلمتان — لا يشترط التشكيل.</small></div>';
+ }
+ $('qcard').innerHTML='<div class="qhead"><span class="qnum">السؤال '+(i+1)+' من '+N+'</span><span class="subj-tag">'+esc(q.l)+'</span></div>'+body+
+ '<div class="qnav"><button class="btn btn-line" id="prev" type="button"'+(i===0?' disabled':'')+'>→ السابق</button>'+(i<N-1?'<button class="btn btn-red" id="next" type="button">التالي ←</button>':'<button class="btn btn-red" id="fin" type="button">إنهاء وإرسال</button>')+'</div><p class="req" id="req"></p>';
+ $('x-subj').textContent=q.l;
+ var qc=$('qcard');qc.classList.remove('in-next','in-prev');void qc.offsetWidth;qc.classList.add(navDir<0?'in-prev':'in-next');
+ qc.querySelectorAll('[data-opt]').forEach(function(b){b.onclick=function(){
+  S.ans[i]=S.opts[i][+b.dataset.opt];
+  qc.querySelectorAll('.opt').forEach(function(x){x.classList.toggle('sel',x===b)});
+  b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');just=i;renderGrid();updNav();
+ }});
+ var ti=$('ti');if(ti){ti.oninput=function(){S.ans[i]=ti.value;renderGrid();updNav()};ti.onkeydown=function(e){if(e.key==='Enter'&&answered(i)){var n=$('next');if(n)go(i+1);else if(allDone())askSubmit()}}}
+ var p=$('prev'),n=$('next'),f=$('fin');
+ if(p)p.onclick=function(){go(i-1)};
+ if(n)n.onclick=function(){if(answered(i))go(i+1)};
+ if(f)f.onclick=function(){if(allDone())askSubmit()};
+ updNav();
+}
+function updNav(){
+ var i=S.cur,a=answered(i),n=$('next'),f=$('fin'),r=$('req');
+ if(n)n.disabled=!a;if(f)f.disabled=!allDone();
+ if(!a)r.textContent='* الإجابة عن هذا السؤال إلزامية — أجب للمتابعة.';
+ else if(f&&!allDone())r.textContent='* يجب الإجابة عن جميع الأسئلة قبل الإرسال (المتبقي: '+(N-cnt())+').';
+ else r.textContent='';
+ $('submit-btn').disabled=!allDone();
+}
+function renderGrid(){
+ var fo=firstOpen(),h='';
+ for(var i=0;i<N;i++)h+='<button type="button" class="'+(answered(i)?'done':'')+' '+(i===S.cur?'cur':'')+'" data-q="'+i+'"'+(i>fo&&!answered(i)?' disabled':'')+'>'+(i+1)+'</button>';
+ $('qgrid').innerHTML=h;
+ $('qgrid').querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){go(+b.dataset.q)}});
+ if(just>=0){var jb=$('qgrid').querySelector('[data-q="'+just+'"]');if(jb)jb.classList.add('just');just=-1}
+ var c=cnt();
+ $('x-count').textContent=c===N?'أجبت عن جميع الأسئلة ✓ يمكنك الإرسال الآن.':'أجبت عن '+c+' من '+N+' — أكمل جميع الأسئلة لتتمكن من الإرسال.';
+ $('submit-btn').disabled=c!==N;$('x-prog').style.width=(c/N*100)+'%';
+}
+function go(i){
+ if(i<0||i>=N)return;if(i>firstOpen()&&!answered(i))return;
+ navDir=i<S.cur?-1:1;S.cur=i;renderQ();renderGrid();window.scrollTo({top:0,behavior:'smooth'});
+}
+function askSubmit(){if(allDone())$('modal').classList.remove('hidden')}
+$('submit-btn').onclick=askSubmit;
+$('modal-cancel').onclick=function(){$('modal').classList.add('hidden')};
+$('modal-ok').onclick=function(){$('modal').classList.add('hidden');finish()};
+$('exit-btn').onclick=function(){$('exit-modal').classList.remove('hidden')};
+$('exit-cancel').onclick=function(){$('exit-modal').classList.add('hidden')};
+$('exit-ok').onclick=function(){$('exit-modal').classList.add('hidden');view('view-intro')};
+function begin(set){Q=set;N=Q.length;newAttempt();navDir=1;view('view-exam');renderQ();renderGrid()}
+$('start-ppt').onclick=function(){begin(QPPT)};
+$('start-min').onclick=function(){begin(QMIN)};
+$('again').onclick=function(){newAttempt();navDir=1;view('view-exam');renderQ();renderGrid()};
+
+function finish(){
+ var score=0,wrong=[];
+ Q.forEach(function(q,i){
+  var ok=q.t==='m'?S.ans[i]===q.o[0]:checkText(S.ans[i],q.k);
+  if(ok)score++;else wrong.push({i:i,q:q,u:S.ans[i]});
+ });
+ var pct=Math.round(score/N*100);
+ $('sc').innerHTML=score+'<small> / '+N+'</small>';
+ $('rt').textContent=pct>=90?'ممتاز! أداء رائع':pct>=75?'جيد جدًا، واصل التقدّم':pct>=60?'جيد، وراجع الأسئلة الخاطئة':'تحتاج إلى مراجعة الدروس ثم أعد المحاولة';
+ $('rs').textContent='النسبة المئوية: '+pct+'%';
+ $('chips').innerHTML='<span class="g">صحيحة: '+score+'</span><span class="b">خاطئة: '+wrong.length+'</span>';
+ if(wrong.length){
+  $('wh').textContent='الأسئلة التي أخطأت فيها وإجاباتها الصحيحة';
+  $('wl').innerHTML=wrong.map(function(w,k){
+   var right=w.q.t==='m'?w.q.o[0]:w.q.a;
+   return '<div class="wr" style="animation-delay:'+Math.min(k*.05,.6)+'s"><span class="lb">'+esc(w.q.l)+'</span><h4>'+(w.i+1)+'. '+esc(w.q.q)+'</h4><div class="ans you"><b>إجابتك</b>'+esc(w.u)+'</div><div class="ans right"><b>الإجابة الصحيحة</b>'+esc(right)+'</div></div>';
+  }).join('');
+ }else{
+  $('wh').textContent='';$('wl').innerHTML='<div class="allok">أجبت عن جميع الأسئلة إجابة صحيحة، ما شاء الله!</div>';
+ }
+ view('view-res');
+}
+newAttempt();
+</script>
+<script>
+(function(){
+var b=document.getElementById('dl-btn');if(!b)return;
+var FN='نماذج-إجابة-اللغة-العربية.pdf',label=b.textContent;
+b.addEventListener('click',async function(e){
+ if(!(window.claude&&window.claude.use))return;
+ e.preventDefault();
+ try{
+  var d=await window.claude.use('downloads');
+  if(!d){window.open('answers.pdf','_blank');return}
+  b.textContent='جارٍ التجهيز…';
+  var r=await fetch('answers.pdf');if(!r.ok)throw new Error('fetch');
+  var blob=await r.blob();
+  await d.save({filename:FN,data:blob});
+  b.textContent='تم التنزيل ✓';
+ }catch(err){
+  b.textContent=(err&&err.code==='declined')?label:'تعذّر التنزيل، حاول مرة أخرى';
+  if(!(err&&err.code==='declined'))setTimeout(function(){b.textContent=label},2500);
+  if(err&&err.code==='declined')return;
+ }
+ setTimeout(function(){b.textContent=label},2500);
+});
+})();
+</script>
+</body>
+</html>
