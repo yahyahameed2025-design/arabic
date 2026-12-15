@@ -1,5 +1,22 @@
 [
  {
+  "t": "أسلوب التعجب",
+  "c": "النحو",
+  "g": "3",
+  "links": [
+   {
+    "type": "video",
+    "t": "شرح الدرس",
+    "u": "https://www.youtube.com/watch?v=PxldzixGE74"
+   },
+   {
+    "type": "form",
+    "t": "أسلوب التعجب",
+    "u": "https://docs.google.com/forms/d/e/1FAIpQLSffwV0-3d4_i01ir9rx2X1GgW3eaF-lzmG7Ms912epGTL-cFQ/viewform"
+   }
+  ]
+ },
+ {
   "t": "قصيدة أنتِ الهوى",
   "c": "القصائد",
   "g": "3",
