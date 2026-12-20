@@ -1,5 +1,44 @@
 [
  {
+  "t": "أسلوب المدح والذم",
+  "c": "النحو",
+  "g": "3",
+  "links": [
+   {
+    "type": "video",
+    "t": "شرح مختصر لأسلوب المدح والذم",
+    "u": "https://www.youtube.com/watch?v=xBOe_yEOJqw"
+   },
+   {
+    "type": "video",
+    "t": "أسلوب المدح والذم",
+    "u": "https://www.youtube.com/watch?v=SJaqPgDPt88"
+   },
+   {
+    "type": "form",
+    "t": "أسلوب المدح والذم",
+    "u": "https://docs.google.com/forms/d/e/1FAIpQLSc6nxD0kklEMfc52GCMJXb8QkDzhQA13GqxT1tACS4bFIDMLA/viewform"
+   }
+  ]
+ },
+ {
+  "t": "أسلوب التفضيل",
+  "c": "النحو",
+  "g": "3",
+  "links": [
+   {
+    "type": "video",
+    "t": "شرح مختصر لاسم التفضيل وصياغته",
+    "u": "https://www.youtube.com/watch?v=nMcKn_b0Drg"
+   },
+   {
+    "type": "video",
+    "t": "حالات التفضيل",
+    "u": "https://www.youtube.com/watch?v=PwhFiGbBP0o"
+   }
+  ]
+ },
+ {
   "t": "قصيدة قيم عربية",
   "c": "القصائد",
   "g": "3",
@@ -183,23 +222,6 @@
   ]
  },
  {
-  "t": "أسلوب التفضيل",
-  "c": "النحو",
-  "g": "3",
-  "links": [
-   {
-    "type": "video",
-    "t": "شرح مختصر لاسم التفضيل وصياغته",
-    "u": "https://www.youtube.com/watch?v=nMcKn_b0Drg"
-   },
-   {
-    "type": "video",
-    "t": "حالات التفضيل",
-    "u": "https://www.youtube.com/watch?v=PwhFiGbBP0o"
-   }
-  ]
- },
- {
   "t": "أسلوب التعجّب",
   "c": "النحو",
   "g": "3",
@@ -220,28 +242,6 @@
     "type": "video",
     "t": "شرح مختصر لأدوات الاستفهام وأغراضه",
     "u": "https://www.youtube.com/watch?v=8uia0WARggk"
-   }
-  ]
- },
- {
-  "t": "أسلوب المدح والذم",
-  "c": "النحو",
-  "g": "3",
-  "links": [
-   {
-    "type": "video",
-    "t": "شرح مختصر لأسلوب المدح والذم",
-    "u": "https://www.youtube.com/watch?v=xBOe_yEOJqw"
-   },
-   {
-    "type": "video",
-    "t": "أسلوب المدح والذم",
-    "u": "https://www.youtube.com/watch?v=SJaqPgDPt88"
-   },
-   {
-    "type": "form",
-    "t": "أسلوب المدح والذم",
-    "u": "https://docs.google.com/forms/d/e/1FAIpQLSc6nxD0kklEMfc52GCMJXb8QkDzhQA13GqxT1tACS4bFIDMLA/viewform"
    }
   ]
  },
